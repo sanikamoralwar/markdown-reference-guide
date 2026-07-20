@@ -285,27 +285,6 @@ You can add badges to make your README look professional.
 
 ---
 
-## How to Add This to GitHub
-
-1. Create a new repository on GitHub.
-2. Click **Add file** → **Create new file**.
-3. Name the file `README.md`.
-4. Copy and paste this entire Markdown content.
-5. Add a commit message like `Added Markdown Learning Guide`.
-6. Click **Commit new file**.
-
----
-
-## Push Using Git Commands
-
-```bash
-git add README.md
-git commit -m "Added Markdown Learning Guide"
-git push origin main
-```
-
----
-
 ## Conclusion
 
 Markdown is an essential skill for developers because it helps create clean, professional, and easy-to-read documentation on GitHub. Practice these examples regularly to improve your README writing skills.
